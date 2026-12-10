@@ -17,7 +17,7 @@
 
 - [ ] ลบโปรเจกต์ wcp-web ใน Vercel (wcp-web.vercel.app เป็นเว็บเวอร์ชันเก่าค้างอยู่)
 - [ ] เปลี่ยนลิงก์ About ของ repo จาก wcp-web.vercel.app เป็น https://worldclassplastic.co.th
-- [ ] (ถ้าต้องการ) ปรับ repo เป็น Private
+- [ ] **ปรับ repo เป็น Private** (Settings → General → Danger Zone → Change visibility) เจ้าของต้องการ 2026-12-10
 
 ## 2. รอข้อมูลจากเจ้าของ (ใส่ใน `C:\projects\inbox\doc\`)
 
