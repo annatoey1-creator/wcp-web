@@ -9,7 +9,8 @@
 - เว็บ Astro (static) ข้อมูลธุรกิจอยู่ที่ `src/data/` บทความอยู่ที่ `src/content/knowledge/`
 - คำสั่ง: `npm run dev` (ดูในเครื่อง) · `npm run build` (ตรวจข้อมูลแล้ว build) · `npm run check:data` (ดูข้อมูลที่ยังรอยืนยัน)
 - รูปอยู่ที่ `public/images/<หมวด>/` และสร้างจาก `tools/crop-images.ps1` ถ้าเพิ่มรูปใหม่ให้เพิ่มในสคริปต์ด้วย
-- push เข้า `main` แล้ว Vercel จะ deploy อัตโนมัติที่ https://wcp-web.vercel.app branch อื่นจะได้ลิงก์ preview
+- เว็บจริงอยู่บน Cloudflare Workers (Worker `wcp-web` บัญชี World Class Plastic) ที่ https://wcp-web.worldclassplastic.workers.dev **push ไม่ได้ขึ้นเว็บให้อัตโนมัติ** ต้องรัน `npm run build` แล้ว `npx wrangler deploy` (บัญชีกำหนดไว้ใน `wrangler.jsonc` แล้ว)
+- Vercel (wcp-web.vercel.app) เลิกใช้แล้ว เป็นบัญชีคนอื่น ค้างเวอร์ชันเก่าไว้ ไม่ต้องสนใจ
 - mockup HTML เดิมอยู่ที่ `archive/html-mockup/` ใช้อ้างอิงเท่านั้น
 
 ## ข้อห้าม
@@ -18,7 +19,7 @@
 - **ห้ามแต่งข้อมูลธุรกิจขึ้นเอง** เช่น ที่อยู่ เบอร์โทร มาตรฐาน/ใบรับรอง ตัวเลขสถิติ รายชื่อลูกค้า ถ้าไม่มีใน `inbox\doc` ให้ใส่เป็น `todo()` และแจ้งผู้ใช้
 - **บริษัทไม่มีฉลากเขียว** ห้ามอ้างว่าสินค้าได้ฉลากเขียว
 - **ห้ามคัดลอกข้อความ รูป หรือโลโก้จากเว็บอื่น** (เช่นเว็บตัวอย่าง propack-asia.com) ใช้เป็นแนวทางเรื่องโครงสร้างเท่านั้น
-- **ห้าม push ขึ้น `main` โดยไม่ถามก่อน** เพราะทุกการ push คือการขึ้นเว็บจริงทันที
+- **ห้ามขึ้นเว็บจริง (`npx wrangler deploy`) หรือ push ขึ้น `main` โดยไม่ถามก่อน** deploy คือการขึ้นเว็บจริงทันที
 - **ห้ามเพิ่ม framework หรือ library** โดยไม่ได้ตกลงกันก่อน (ตกลงใช้ Astro แล้ว)
 
 ## ข้อห้ามเพิ่มเติม

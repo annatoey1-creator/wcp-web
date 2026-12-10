@@ -10,13 +10,13 @@
 
 ## สถานะตอนนี้
 
-- เว็บจริง: https://wcp-web.vercel.app (push เข้า `main` = deploy ทันทีผ่าน Vercel ใช้เวลาประมาณ 20 วินาที)
+- เว็บจริง: https://wcp-web.worldclassplastic.workers.dev (Cloudflare Worker `wcp-web` บัญชี World Class Plastic) **push ไม่ได้ขึ้นเว็บให้** ต้อง `npm run build` แล้ว `npx wrangler deploy` ขึ้นล่าสุด 2026-11-23 (ตรงกับ `aa615eb`) Vercel (wcp-web.vercel.app) เป็นบัญชีคนอื่น ค้างเวอร์ชันก่อน 22 พ.ย. ไม่มี GTM เจ้าของสั่งให้ทิ้งไว้
 - ดูในเครื่อง: `npm install` แล้ว `npm run build` และ `npx astro preview --port 4321` เปิด http://localhost:4321
-- `main` ล่าสุด `aa615eb` (2026-11-23) push ขึ้น GitHub ครบแล้ว ไม่มี commit ค้าง
+- `main` มี commit คู่มือ/ตั้งค่าที่ยังไม่ได้ push (ไม่เปลี่ยนหน้าเว็บ) ถามเจ้าของก่อน push
 - งานหลังเซสชันก่อน (push ขึ้น main แล้วทั้งหมด)
-  - 2026-11-22: ยืนยันหน้าเกี่ยวกับเรา และบริการออกแบบโลโก้/แพ็กเกจจิ้งฟรีสำหรับ OEM · บทความ "ถุงขยะดำมีกี่เกรด" (`black-trash-bag-grades`) · `/llms.txt` สรุปข้อมูลบริษัทให้ AI อ่าน · Google Tag Manager `GTM-TT8M8VBQ` ทุกหน้า (ตั้งที่ `site.gtmId`) · `wrangler.jsonc` สำหรับขึ้นเว็บบน Cloudflare Workers (มีไฟล์ตั้งค่าแล้ว ยังไม่ได้ยืนยันว่า deploy ใช้งานจริง)
+  - 2026-11-22: ยืนยันหน้าเกี่ยวกับเรา และบริการออกแบบโลโก้/แพ็กเกจจิ้งฟรีสำหรับ OEM · บทความ "ถุงขยะดำมีกี่เกรด" (`black-trash-bag-grades`) · `/llms.txt` สรุปข้อมูลบริษัทให้ AI อ่าน · Google Tag Manager `GTM-TT8M8VBQ` ทุกหน้า (ตั้งที่ `site.gtmId`) · `wrangler.jsonc` สำหรับขึ้นเว็บบน Cloudflare Workers (ใช้งานจริงแล้ว)
   - 2026-11-23: **ออกแบบหน้าแรกใหม่ตามแบบของเจ้าของ เปลี่ยนธีมทั้งเว็บเป็นดำ-ส้มทอง** h1 ใหม่ "โรงงานผลิตถุงขยะรีไซเคิลคุณภาพสูง" ใช้รูปสินค้าแบรนด์ SUMO (`public/images/sumo/`) และรูปโรงงานจริง เอาแถบบนสุดออก ไอคอนหน้าแรกเป็นสีทอง (`src/components/Icon.astro`) การ์ดถุงรีไซเคิลในหน้าแรกเปลี่ยนเป็นถุงขยะดำหูหิ้ว
-- **branch `custom-domain` (ยังไม่ merge)** commit `7a1a4ab` เปลี่ยนที่อยู่เว็บเป็น `https://worldclassplastic.co.th` ใน `astro.config.mjs` และ `site.url` **รอ THNIC อนุมัติโดเมนก่อน** ห้าม merge จนกว่าโดเมนใช้งานได้ และต้องถามก่อน
+- **branch `custom-domain` (ยังไม่ merge)** commit `7a1a4ab` เปลี่ยนที่อยู่เว็บเป็น `https://worldclassplastic.co.th` ใน `astro.config.mjs` และ `site.url` **รอ THNIC อนุมัติโดเมนก่อน (คาดว่าอนุมัติ 11 ธ.ค. 2569)** ห้าม merge จนกว่าโดเมนใช้งานได้ และต้องถามก่อน
 - branch `cloudflare-llms` และ `homepage-redesign` merge เข้า main แล้ว ไม่มีอะไรค้าง
 - `task.md` ยังเป็นฉบับ 2026-11-22 (อ้าง branch `astro-site` ที่ไม่มีแล้ว) ควรอัปเดตตาม handoff นี้
 - README.md ยังอธิบายโครงสร้าง HTML เดิม ต้องอัปเดตทีหลัง (ถามผู้ใช้ก่อน)
@@ -33,7 +33,7 @@
 | ธีม | **ดำ-ส้มทอง** (เปลี่ยน 2026-11-23 ตามแบบของเจ้าของ) ดำ `#1a1a1a` แถบเมนู/footer `#111111` ส้มทองปุ่มหลัก `#f5a01a` ไอคอนทอง `#c9a227` ฟอนต์ Prompt + Sarabun เขียวใช้เฉพาะสีประจำสินค้า แดงใช้เฉพาะถุงติดเชื้อ ค่าสีอยู่ใน `src/styles/global.css` |
 | หน้าแรก | h1 = "โรงงานผลิตถุงขยะรีไซเคิลคุณภาพสูง" จุดเด่น 4 ข้อ สินค้า 5 กลุ่ม ขั้นตอนผลิต 5 ขั้น กลุ่มลูกค้า เหตุผลที่เลือกเรา แถบ OEM บทความ ปุ่ม LINE ปิดท้าย |
 | วัดผล | Google Tag Manager `GTM-TT8M8VBQ` (เปลี่ยนที่ `site.gtmId` ที่เดียว) |
-| โดเมน | `worldclassplastic.co.th` รอ THNIC อนุมัติ เตรียมไว้ใน branch `custom-domain` |
+| โดเมน | `worldclassplastic.co.th` จดที่ THNIC คาดว่าอนุมัติ 11 ธ.ค. 2569 จะใช้ Cloudflare เตรียมไว้ใน branch `custom-domain` |
 | ฉลากเขียว | **บริษัทไม่มีฉลากเขียว** ห้ามอ้างบนเว็บ หน้าสินค้าชื่อ "ถุงขยะรีไซเคิล" `/products/recycled-bags` |
 | SEO | ทุกหน้าใส่ `noindex` จนกว่าข้อมูลจริงครบ (`site.indexable = false`) |
 | commit | **ข้อความ commit เป็นภาษาไทยเท่านั้น** (กฎอยู่ใน CLAUDE.md และ AGENTS.md) |
@@ -72,8 +72,8 @@
 
 ## งานถัดไป
 
-1. รอ THNIC อนุมัติ `worldclassplastic.co.th` แล้วผูกโดเมนกับที่ host และถามก่อน merge `custom-domain` เข้า main
-2. ตกลงกับผู้ใช้ว่าจะ host ที่ Vercel ต่อหรือย้ายไป Cloudflare Workers (มี `wrangler.jsonc` แล้ว)
+1. THNIC จะอนุมัติ `worldclassplastic.co.th` วันที่ 11 ธ.ค. 2569 (ตรวจว่าใช้งานได้จริง) แล้วผูกโดเมนกับ Cloudflare (เจ้าของเลือกใช้ Cloudflare) และถามก่อน merge `custom-domain` เข้า main
+2. ผูกโดเมนกับ Worker `wcp-web` (Custom Domain) หลัง Cloudflare zone active แล้ว merge `custom-domain` แล้ว deploy ใหม่ (ถามก่อน)
 3. อัปเดต `task.md` ให้ตรงกับสถานะจริง
 4. รอข้อมูลจากเจ้าของ ลำดับแรกคือที่อยู่ ลิงก์ Google Maps เลขผู้เสียภาษี และตารางสเปก
 5. อัปเดต README.md ให้ตรงกับ Astro (ถามก่อน เพราะผู้ใช้แก้ค้างไว้)
@@ -84,5 +84,5 @@
 - Windows ล็อกโฟลเดอร์ทำให้ `git mv` ทั้งโฟลเดอร์ไม่ได้ ให้ย้ายทีละไฟล์
 - ถ้าจะถ่ายภาพหน้าจอด้วย Edge headless (`--screenshot`) ความกว้างขั้นต่ำประมาณ 500px ถ้าจะเช็คมือถือ 390px ให้ใช้ iframe กว้าง 390px ในหน้า HTML ทดสอบ
 - เครื่องไม่มี Python มี Node 24 (รัน `.ts` ได้ตรงๆ)
-- `vercel.json` ใช้ `framework: astro` + `cleanUrls: true` ส่วน `astro.config.mjs` ใช้ `build.format: 'file'`
+- `astro.config.mjs` ใช้ `build.format: 'file'` และ `wrangler.jsonc` ใช้ `html_handling: auto-trailing-slash` ทำให้ `/about` เปิด `about.html` ได้ (`vercel.json` เหลือไว้เฉยๆ ไม่ได้ใช้แล้ว)
 - ห้ามแก้ไฟล์เดิมใน `C:\projects\inbox` (สร้างโฟลเดอร์และเช็กลิสต์ใหม่ได้ตามที่ผู้ใช้สั่ง)
