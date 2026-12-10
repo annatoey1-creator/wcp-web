@@ -15,6 +15,7 @@
 
 โค้ดเว็บอยู่ใน GitHub ของคนอื่น (repo `annatoey1-creator/wcp-web` เป็น Public) บัญชี `nuisaranth` push ได้ แต่ตั้งค่า repo ไม่ได้ (เจ้าของตัดสินใจ 2026-12-10 ว่าไม่ต้องโอน repo มา)
 
+- [ ] **ขอสิทธิ์ Admin ใน repo ให้บัญชี `nuisaranth`** (ตอนนี้เป็น Write: push ได้ แต่ตั้งค่า repo ไม่ได้) ถ้าได้ Admin ข้อเปลี่ยนลิงก์ About และปรับเป็น Private ทำเองได้
 - [ ] ลบโปรเจกต์ wcp-web ใน Vercel (wcp-web.vercel.app เป็นเว็บเวอร์ชันเก่าค้างอยู่)
 - [ ] เปลี่ยนลิงก์ About ของ repo จาก wcp-web.vercel.app เป็น https://worldclassplastic.co.th
 - [ ] **ปรับ repo เป็น Private** (Settings → General → Danger Zone → Change visibility) เจ้าของต้องการ 2026-12-10
