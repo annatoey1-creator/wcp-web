@@ -1,17 +1,23 @@
 # Task: สิ่งที่ต้องทำ เว็บ World Class Plastic
 
-อัปเดตล่าสุด: 2026-11-22 · branch: `astro-site`
+อัปเดตล่าสุด: 2026-12-10 · เว็บจริง: https://wcp-web.worldclassplastic.workers.dev (Cloudflare)
 
 วิธีใช้: ทำเสร็จข้อไหนให้เปลี่ยน `[ ]` เป็น `[x]` ดูรายการข้อมูลที่ยังค้างแบบละเอียดได้ด้วยคำสั่ง `npm run check:data`
 
 ## 1. รอตัดสินใจ (ที่ปรึกษา / เจ้าของ)
 
 - [x] ช่องทางติดต่อ: ใช้ LINE OA อย่างเดียว ไม่มีแบบฟอร์ม (ตัดสินใจ 2026-11-22)
-- [ ] commit และ push branch `astro-site` เพื่อดู preview บน Vercel
-- [ ] commit README.md ที่แก้ค้างไว้ไปด้วยหรือไม่
 - [ ] เก็บบทความตัวอย่าง "วิธีเลือกขนาดถุงขยะ" ไว้หรือลบ
 - [ ] จะใส่แพ็กเกจราคา OEM 4 ระดับจาก mockup เดิมหรือไม่
 - [ ] จะทำหน้าภาษาอังกฤษสำหรับลูกค้าส่งออกเมื่อไหร่
+
+## รอเจอเจ้าของบัญชี GitHub / Vercel (annatoey1-creator)
+
+โค้ดเว็บอยู่ใน GitHub ของคนอื่น (repo `annatoey1-creator/wcp-web` เป็น Public) บัญชี `nuisaranth` push ได้ แต่ตั้งค่า repo ไม่ได้ (เจ้าของตัดสินใจ 2026-12-10 ว่าไม่ต้องโอน repo มา)
+
+- [ ] ลบโปรเจกต์ wcp-web ใน Vercel (wcp-web.vercel.app เป็นเว็บเวอร์ชันเก่าค้างอยู่)
+- [ ] เปลี่ยนลิงก์ About ของ repo จาก wcp-web.vercel.app เป็น https://worldclassplastic.co.th
+- [ ] (ถ้าต้องการ) ปรับ repo เป็น Private
 
 ## 2. รอข้อมูลจากเจ้าของ (ใส่ใน `C:\projects\inbox\doc\`)
 
@@ -47,7 +53,7 @@
 - [x] ใส่ลิงก์ LINE และ QR code ในเว็บ
 - [ ] ตรวจข้อกำหนดตราชีวอันตรายกับกฎกระทรวงว่าด้วยการกำจัดมูลฝอยติดเชื้อ พ.ศ. 2545 ก่อนเขียนในหน้าถุงแดง
 - [ ] ทำรูป OG สำหรับแชร์ LINE/Facebook ขนาด 1200×630
-- [ ] อัปเดต README.md ให้ตรงกับโครงสร้าง Astro
+- [x] อัปเดต README.md ให้ตรงกับโครงสร้าง Astro (2026-12-10)
 - [ ] เขียนคู่มือสั้นสำหรับเจ้าของ: สั่ง AI อย่างไร (เขียนบทความ / แก้ข้อมูล / เพิ่มสินค้า)
 - [ ] เขียนบทความชุดแรก อย่างน้อย 1 เรื่องต่อหมวด (4 หมวด)
 
@@ -56,8 +62,7 @@
 - [ ] `npm run check:data` ไม่เหลือรายการค้าง
 - [ ] เจ้าของตรวจ preview ทุกหน้าและอนุมัติ
 - [ ] เปลี่ยน `site.indexable` เป็น `true` ใน `src/data/site.ts`
-- [ ] merge `astro-site` เข้า `main` (ถามก่อนทุกครั้ง)
-- [ ] ผูกโดเมนจริง (ถ้ามี) และแก้ `site` ใน `astro.config.mjs` และ `url` ใน `site.ts`
+- [ ] ผูกโดเมน `worldclassplastic.co.th` กับ Worker `wcp-web` บน Cloudflare (THNIC คาดว่าอนุมัติ 11 ธ.ค. 2569) แล้ว merge branch `custom-domain` และขึ้นเว็บใหม่ด้วย `npx wrangler deploy` (ถามก่อนทุกครั้ง)
 - [ ] ส่ง sitemap ใน Google Search Console
 - [ ] ตั้งค่า Google Business Profile ให้ชื่อ ที่อยู่ เบอร์ ตรงกับเว็บ
 
@@ -70,3 +75,4 @@
 - [x] ตัดฉลากเขียวออกทั้งหมด
 - [x] เขียน AGENTS.md และอัปเดต CLAUDE.md
 - [x] ปรับธีมเป็นเขียวเข้ม + ทอง และ hero แบบสไลด์ ตาม mockup v1 (`inbox/backup/web-v1.png`)
+- [x] ย้ายเว็บจาก Vercel ไป Cloudflare Workers บัญชี World Class Plastic (ขึ้นเว็บล่าสุด 2026-11-23 ยืนยัน 2026-12-10)
