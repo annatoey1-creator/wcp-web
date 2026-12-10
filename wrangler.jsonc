@@ -3,6 +3,8 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "wcp-web",
+  // บัญชี World Class Plastic (เครื่องนี้ล็อกอินไว้หลายบัญชี กันขึ้นเว็บผิดบัญชี)
+  "account_id": "b7986b682020ac070260ad7f9a3ea64a",
   "compatibility_date": "2025-11-01",
   "assets": {
     "directory": "./dist",
