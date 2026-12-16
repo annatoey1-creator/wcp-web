@@ -3,7 +3,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://wcp-web.vercel.app',
+  site: 'https://worldclassplastic.co.th',
   trailingSlash: 'never',
   build: { format: 'file' },
   integrations: [sitemap()],
