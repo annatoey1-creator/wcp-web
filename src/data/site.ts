@@ -59,7 +59,7 @@ export const site = {
     hours: todo('เวลาทำการ'),
     mapsEmbedUrl: '', // ลิงก์ embed จาก Google Maps
     mapsUrl: 'https://www.google.com/maps?q=13.64143,100.43248', // พิกัดจากลิงก์แผนที่ที่เจ้าของส่งมา 2026-12-16
-    facebook: unconfirmed('https://www.facebook.com/worldclassplastic', 'จาก mockup เดิม'),
+    facebook: confirmed('https://www.facebook.com/worldclassplastic'), // เจ้าของยืนยันในแชต 2026-12-16
   },
 
   // ยืนยันแล้วในแชต 2026-11-22 (ตัวเลข 3 ตัน/วัน ในสไลด์เดิมเป็นข้อมูลเก่า)
