@@ -44,20 +44,21 @@ export const site = {
   tagline: 'โรงงานผลิตและขายส่งถุงขยะ B2B รับสร้างแบรนด์ OEM',
 
   contact: {
-    phone: unconfirmed('061-968-2828', 'จากสไลด์เดิม'),
-    phoneHref: 'tel:+66619682828',
+    phone: confirmed('082-859-3777'), // เจ้าของให้ในแชต 2026-12-16 (แทน 061-968-2828 จากสไลด์เดิม)
+    phoneHref: 'tel:+66828593777',
     // LINE OA ID ขึ้นต้นด้วย @ เช่น '@worldclassplastic' ใส่แล้วปุ่ม LINE ทุกปุ่มจะเปิดแชตพร้อมข้อความให้เอง
     lineOaId: '',
     // ลิงก์เพิ่มเพื่อน LINE ส่วนตัวของฝ่ายขาย (ยังไม่ใช่ LINE OA) เจ้าของยืนยัน 2026-11-22
     // ถ้าเปลี่ยนเป็น LINE OA ภายหลัง ให้ใส่ lineOaId แทน ปุ่มจะพิมพ์ข้อความไว้ให้ลูกค้าอัตโนมัติ
     lineAddUrl: 'https://line.me/ti/p/mVLJ2wja5-',
     lineQr: '/images/brand/line-qr.jpg',
-    email: todo('อีเมลฝ่ายขาย'),
-    address: todo('ที่อยู่โรงงาน'),
+    // ที่อยู่และอีเมล เจ้าของให้ในแชต 2026-12-16
+    email: confirmed('worldclassplastic@outlook.co.th'),
+    address: confirmed('581/54 ซอยแสมดำ บางขุนเทียน กรุงเทพมหานคร 10150'),
     taxId: todo('เลขประจำตัวผู้เสียภาษี'),
     hours: todo('เวลาทำการ'),
     mapsEmbedUrl: '', // ลิงก์ embed จาก Google Maps
-    mapsUrl: '',
+    mapsUrl: 'https://www.google.com/maps?q=13.64143,100.43248', // พิกัดจากลิงก์แผนที่ที่เจ้าของส่งมา 2026-12-16
     facebook: unconfirmed('https://www.facebook.com/worldclassplastic', 'จาก mockup เดิม'),
   },
 
