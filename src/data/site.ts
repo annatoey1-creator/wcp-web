@@ -55,7 +55,7 @@ export const site = {
     // ที่อยู่และอีเมล เจ้าของให้ในแชต 2026-12-16
     email: confirmed('worldclassplastic@outlook.co.th'),
     address: confirmed('581/54 ซอยแสมดำ บางขุนเทียน กรุงเทพมหานคร 10150'),
-    taxId: todo('เลขประจำตัวผู้เสียภาษี'),
+    taxId: confirmed('0105563079502'), // เจ้าของให้ในแชต 2026-12-16 (เลขตรวจสอบถูกต้อง)
     hours: todo('เวลาทำการ'),
     mapsEmbedUrl: '', // ลิงก์ embed จาก Google Maps
     mapsUrl: 'https://www.google.com/maps?q=13.64143,100.43248', // พิกัดจากลิงก์แผนที่ที่เจ้าของส่งมา 2026-12-16
