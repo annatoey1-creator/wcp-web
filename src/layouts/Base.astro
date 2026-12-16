@@ -12,9 +12,10 @@ interface Props {
   type?: 'website' | 'article';
   jsonLd?: object | object[];
 }
-const { title, description, image = '/images/factory/production-line.jpg', type = 'website', jsonLd } = Astro.props;
+const { title, description, image = '/images/og/home.jpg', type = 'website', jsonLd } = Astro.props;
 const fullTitle = title.includes(site.brand) ? title : `${title} | ${site.brand}`;
-const canonical = new URL(Astro.url.pathname, site.url).href;
+// build.format 'file' ให้ path ลงท้าย .html แต่เว็บจริงเปิดแบบไม่มี .html (/about.html ถูก redirect ไป /about) ให้ตรงกับ sitemap
+const canonical = new URL(Astro.url.pathname.replace(/(index)?\.html$/, ''), site.url).href;
 const ogImage = new URL(image, site.url).href;
 
 // Organization schema: ใส่เฉพาะข้อมูลที่ยืนยันแล้ว

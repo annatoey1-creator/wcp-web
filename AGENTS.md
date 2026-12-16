@@ -11,7 +11,7 @@
 - บทความอยู่ที่ `src/content/knowledge/*.md` หนึ่งไฟล์ต่อหนึ่งบทความ
 - หมวดบทความอยู่ที่ `src/data/knowledge.ts`
 - รูปอยู่ที่ `public/images/<หมวด>/` ไฟล์ PDF อยู่ที่ `public/downloads/`
-- เว็บจริงอยู่บน Cloudflare Workers (Worker `wcp-web` บัญชี World Class Plastic) ที่ https://wcp-web.worldclassplastic.workers.dev ขึ้นเว็บด้วย `npm run build` แล้ว `npx wrangler deploy` **push อย่างเดียวเว็บไม่เปลี่ยน** Vercel เลิกใช้แล้ว
+- เว็บจริงอยู่บน Cloudflare Workers (Worker `wcp-web` บัญชี World Class Plastic) ที่ https://worldclassplastic.co.th (ที่อยู่สำรอง https://wcp-web.worldclassplastic.workers.dev) ขึ้นเว็บด้วย `npm run build` แล้ว `npx wrangler deploy` **push อย่างเดียวเว็บไม่เปลี่ยน** Vercel เลิกใช้แล้ว
 - เอกสารต้นฉบับจากเจ้าของอยู่ที่ `C:\projects\inbox\doc\` และรูปอยู่ที่ `C:\projects\inbox\picture\`
 - mockup HTML เดิมอยู่ที่ `archive/html-mockup/` ใช้อ้างอิงเท่านั้น ห้ามแก้
 

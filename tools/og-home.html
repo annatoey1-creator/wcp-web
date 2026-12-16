@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- แม่แบบรูปแชร์หน้าแรก (OG image 1200x630) สร้างรูปด้วย tools/make-og.ps1 -->
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body { font-family: 'Prompt', sans-serif; color: #1a1a1a; display: flex;
+         background: linear-gradient(180deg, #fbf8f3 0%, #f3eee6 100%); }
+  .text { width: 690px; padding: 56px 0 0 64px; }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .brand img { width: 84px; height: 84px; border-radius: 50%; }
+  .brand b { display: block; font-size: 26px; font-weight: 700; letter-spacing: .5px; }
+  .brand span { font-size: 18px; font-weight: 500; color: #5e5850; }
+  h1 { margin-top: 52px; font-size: 64px; font-weight: 700; line-height: 1.25; }
+  h1 span { display: block; color: #e58a00; }
+  p { margin-top: 30px; font-size: 21px; white-space: nowrap; font-weight: 500; color: #3a3530; }
+  .photo { flex: 1; background: url(../public/images/factory/production-line.jpg) center 35% / cover;
+           box-shadow: inset 60px 0 60px -40px #f6f2eb; }
+</style>
+</head>
+<body>
+  <div class="text">
+    <div class="brand">
+      <img src="../public/images/brand/logo-mark.jpg" alt="">
+      <div><b>WORLD CLASS PLASTIC</b><span>บริษัท เวิลด์คลาสพลาสติก จำกัด</span></div>
+    </div>
+    <h1>โรงงานผลิตถุงขยะ<span>รีไซเคิลคุณภาพสูง</span></h1>
+    <p>รับผลิตถุงขยะดำรีไซเคิลและถุงขยะสี · รับผลิต OEM ครบวงจร</p>
+  </div>
+  <div class="photo"></div>
+</body>
+</html>

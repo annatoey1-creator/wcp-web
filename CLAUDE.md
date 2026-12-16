@@ -9,7 +9,7 @@
 - เว็บ Astro (static) ข้อมูลธุรกิจอยู่ที่ `src/data/` บทความอยู่ที่ `src/content/knowledge/`
 - คำสั่ง: `npm run dev` (ดูในเครื่อง) · `npm run build` (ตรวจข้อมูลแล้ว build) · `npm run check:data` (ดูข้อมูลที่ยังรอยืนยัน)
 - รูปอยู่ที่ `public/images/<หมวด>/` และสร้างจาก `tools/crop-images.ps1` ถ้าเพิ่มรูปใหม่ให้เพิ่มในสคริปต์ด้วย
-- เว็บจริงอยู่บน Cloudflare Workers (Worker `wcp-web` บัญชี World Class Plastic) ที่ https://wcp-web.worldclassplastic.workers.dev **push ไม่ได้ขึ้นเว็บให้อัตโนมัติ** ต้องรัน `npm run build` แล้ว `npx wrangler deploy` (บัญชีกำหนดไว้ใน `wrangler.jsonc` แล้ว)
+- เว็บจริงอยู่บน Cloudflare Workers (Worker `wcp-web` บัญชี World Class Plastic) ที่ https://worldclassplastic.co.th (ที่อยู่สำรอง https://wcp-web.worldclassplastic.workers.dev) **push ไม่ได้ขึ้นเว็บให้อัตโนมัติ** ต้องรัน `npm run build` แล้ว `npx wrangler deploy` (บัญชีกำหนดไว้ใน `wrangler.jsonc` แล้ว)
 - Vercel (wcp-web.vercel.app) เลิกใช้แล้ว เป็นบัญชีคนอื่น ค้างเวอร์ชันเก่าไว้ ไม่ต้องสนใจ
 - mockup HTML เดิมอยู่ที่ `archive/html-mockup/` ใช้อ้างอิงเท่านั้น
 

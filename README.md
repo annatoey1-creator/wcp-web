@@ -2,7 +2,7 @@
 
 เว็บไซต์ของบริษัท เวิลด์คลาสพลาสติก จำกัด โรงงานผลิตและขายส่งถุงขยะ รับผลิต OEM
 
-**เว็บจริง:** https://wcp-web.worldclassplastic.workers.dev (กำลังย้ายไป `worldclassplastic.co.th`)
+**เว็บจริง:** https://worldclassplastic.co.th (ที่อยู่สำรอง https://wcp-web.worldclassplastic.workers.dev)
 
 > กฎการทำงานทั้งหมดอยู่ใน [AGENTS.md](AGENTS.md) และ [CLAUDE.md](CLAUDE.md) อ่านก่อนแก้เว็บ
 
@@ -55,4 +55,4 @@ npx wrangler deploy  # ขึ้นเว็บจริงบน Cloudflare (�
 
 ## หมายเหตุ
 
-- Vercel (wcp-web.vercel.app) เลิกใช้แล้ว เป็นเวอร์ชันเก่าที่ไม่อัปเดต `vercel.json` เหลือไว้เฉยๆ
+- Vercel (wcp-web.vercel.app) เลิกใช้แล้ว เป็นเวอร์ชันเก่าที่ไม่อัปเดต
